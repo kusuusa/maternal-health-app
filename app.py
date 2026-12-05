@@ -2,7 +2,7 @@ import joblib
 import pandas as pd
 import streamlit as st
 
-model = joblib.load("maternal_health_model.pkl")
+model = joblib.load("maternal_health_model (2).pkl")
 
 st.title("Maternal Health Risk Predictor")
 st.write("Enter the patient's vital signs to predict her risk level.")
