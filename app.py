@@ -203,7 +203,7 @@ def gauge(p_high, threshold):
             },
         )
     )
-    fig.update_layout(height=250, margin=dict(l=20, r=20, t=50, b=10), paper_bgcolor="rgba(0,0,0,0)")
+    fig.update_layout(height=260, margin=dict(l=40, r=40, t=50, b=10), paper_bgcolor="rgba(0,0,0,0)")
     return fig
 
 
